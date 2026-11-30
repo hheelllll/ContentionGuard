@@ -1,0 +1,6 @@
+run_id,schema,server_pid,port,cohort,requests,committed,business_rejected,rejection_code,observed_value,http_500,server_40P01,pg_database_deadlock_delta,i1,i2,i3,i4,i5,i6,snapshot,conservation,effects,i5_history,i6_history,initial_confirmed,final_confirmed,initial_pending,final_pending,committed_applies,committed_approvals,committed_rejections,committed_drops,history_issues,violation_samples,matched
+20261125T145927Z-6569902323334890792,cg_phase5_http_fe3923af7cd3,14288,49211,CAPACITY,20,2,18,COURSE_FULL,3,,,,,,,,,,,,,,,,,,,,,,,,,true
+20261125T145927Z-6569902323334890792,cg_phase5_http_fe3923af7cd3,14288,49211,TIMETABLE,5,1,4,TIME_CONFLICT,1,,,,,,,,,,,,,,,,,,,,,,,,,true
+20261125T145927Z-6569902323334890792,cg_phase5_http_fe3923af7cd3,14288,49211,CREDITS,5,1,4,CREDIT_LIMIT_EXCEEDED,18,,,,,,,,,,,,,,,,,,,,,,,,,true
+20261125T145927Z-6569902323334890792,cg_phase5_http_fe3923af7cd3,14288,49211,DUPLICATE,10,1,9,DUPLICATE_APPLICATION,1,,,,,,,,,,,,,,,,,,,,,,,,,true
+20261125T145927Z-6569902323334890792,cg_phase5_http_fe3923af7cd3,14288,49211,TOTAL,40,5,35,COURSE_FULL|TIME_CONFLICT|CREDIT_LIMIT_EXCEEDED|DUPLICATE_APPLICATION,,0,0,0,0,0,0,0,0,0,PASS,PASS,PASS,NOT_VERIFIABLE,NOT_VERIFIABLE,3,7,30,27,1,4,0,0,[],{},true

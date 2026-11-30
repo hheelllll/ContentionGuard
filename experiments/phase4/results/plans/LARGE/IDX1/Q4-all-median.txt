@@ -1,0 +1,14 @@
+Measured plan: plans/LARGE/IDX1/Q4-all-7.json
+Sort  (estimated rows=5000, actual rows=5000, loops=1, shared hit=6616, shared read=0)
+  Sort Method: quicksort
+  Sort Key: ["c.course_id"]
+  Aggregate  (estimated rows=5000, actual rows=5000, loops=1, shared hit=6616, shared read=0)
+    Strategy: Hashed
+    Hash Join  (estimated rows=500000, actual rows=500496, loops=1, shared hit=6616, shared read=0)
+      Join Type: Right
+      Hash Cond: ((a.course_id)::text = (c.course_id)::text)
+      Seq Scan on course_applications  (estimated rows=500000, actual rows=500000, loops=1, shared hit=6544, shared read=0)
+      Hash  (estimated rows=5000, actual rows=5000, loops=1, shared hit=72, shared read=0)
+        Seq Scan on courses  (estimated rows=5000, actual rows=5000, loops=1, shared hit=72, shared read=0)
+Planning Time: 0.161 ms
+Execution Time: 150.796 ms

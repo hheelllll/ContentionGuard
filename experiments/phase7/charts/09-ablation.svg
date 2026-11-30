@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="730" viewBox="0 0 880 730" role="img">
+  <title>Queueing, batching and adaptive sizing</title><desc>32 workers • median and run-level min–max</desc>
+  <style>text{font-family:'Segoe UI',sans-serif;fill:#15253a} .tick{font-size:13px} .axis{font-size:13px;font-weight:600}</style>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="42" y="44" font-size="26" font-weight="700">Queueing, batching and adaptive sizing</text>
+  <text x="42" y="69" font-size="14">32 workers • median and run-level min–max</text>
+<text class="axis" x="85" y="106">Commits / second</text>
+<line x1="85" x2="842" y1="334.00" y2="334.00" stroke="#d7e1ea"/><text class="tick" x="76" y="338.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="290.40" y2="290.40" stroke="#d7e1ea"/><text class="tick" x="76" y="294.40" text-anchor="end">1000</text>
+<line x1="85" x2="842" y1="246.80" y2="246.80" stroke="#d7e1ea"/><text class="tick" x="76" y="250.80" text-anchor="end">2000</text>
+<line x1="85" x2="842" y1="203.20" y2="203.20" stroke="#d7e1ea"/><text class="tick" x="76" y="207.20" text-anchor="end">3000</text>
+<line x1="85" x2="842" y1="159.60" y2="159.60" stroke="#d7e1ea"/><text class="tick" x="76" y="163.60" text-anchor="end">4000</text>
+<line x1="85" x2="842" y1="116.00" y2="116.00" stroke="#d7e1ea"/><text class="tick" x="76" y="120.00" text-anchor="end">5000</text>
+<text class="tick" x="115.00" y="356" text-anchor="middle">W1 uniform</text>
+<text class="tick" x="347.33" y="356" text-anchor="middle">W1 hot</text>
+<text class="tick" x="579.67" y="356" text-anchor="middle">W2 student hotspot</text>
+<text class="tick" x="812.00" y="356" text-anchor="middle">W4 mixed</text>
+<text class="axis" x="463.5" y="378" text-anchor="middle"></text>
+<path d="M101.50 142.04 H107.50 M104.50 142.04 V128.69 M101.50 128.69 H107.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="104.50" cy="136.33" r="4" fill="#286498"/>
+<path d="M333.83 286.97 H339.83 M336.83 286.97 V286.38 M333.83 286.38 H339.83" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="336.83" cy="286.70" r="4" fill="#286498"/>
+<path d="M566.17 315.66 H572.17 M569.17 315.66 V313.80 M566.17 313.80 H572.17" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="569.17" cy="314.25" r="4" fill="#286498"/>
+<path d="M798.50 276.87 H804.50 M801.50 276.87 V272.19 M798.50 272.19 H804.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="801.50" cy="276.67" r="4" fill="#286498"/>
+<path d="M104.50 136.33 L336.83 286.70 L569.17 314.25 L801.50 276.67 " fill="none" stroke-width="2" stroke="#286498"/>
+<circle cx="92" cy="404" r="5" fill="#286498"/><text class="tick" x="104" y="409">B1</text>
+<path d="M108.50 148.56 H114.50 M111.50 148.56 V146.53 M108.50 146.53 H114.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="111.50" cy="148.11" r="4" fill="#137b62"/>
+<path d="M340.83 290.99 H346.83 M343.83 290.99 V287.03 M340.83 287.03 H346.83" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="343.83" cy="290.66" r="4" fill="#137b62"/>
+<path d="M573.17 315.64 H579.17 M576.17 315.64 V314.56 M573.17 314.56 H579.17" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="576.17" cy="314.79" r="4" fill="#137b62"/>
+<path d="M805.50 280.37 H811.50 M808.50 280.37 V279.85 M805.50 279.85 H811.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="808.50" cy="280.03" r="4" fill="#137b62"/>
+<path d="M111.50 148.11 L343.83 290.66 L576.17 314.79 L808.50 280.03 " fill="none" stroke-width="2" stroke="#137b62"/>
+<circle cx="197" cy="404" r="5" fill="#137b62"/><text class="tick" x="209" y="409">B4</text>
+<path d="M115.50 156.08 H121.50 M118.50 156.08 V146.66 M115.50 146.66 H121.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="118.50" cy="149.12" r="4" fill="#a73968"/>
+<path d="M347.83 282.33 H353.83 M350.83 282.33 V278.23 M347.83 278.23 H353.83" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="350.83" cy="281.65" r="4" fill="#a73968"/>
+<path d="M580.17 316.11 H586.17 M583.17 316.11 V314.67 M580.17 314.67 H586.17" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="583.17" cy="315.93" r="4" fill="#a73968"/>
+<path d="M812.50 270.72 H818.50 M815.50 270.72 V264.98 M812.50 264.98 H818.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="815.50" cy="269.93" r="4" fill="#a73968"/>
+<path d="M118.50 149.12 L350.83 281.65 L583.17 315.93 L815.50 269.93 " fill="none" stroke-width="2" stroke="#a73968"/>
+<circle cx="302" cy="404" r="5" fill="#a73968"/><text class="tick" x="314" y="409">P1-Fixed</text>
+<path d="M122.50 149.39 H128.50 M125.50 149.39 V147.28 M122.50 147.28 H128.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="125.50" cy="148.09" r="4" fill="#8a690d"/>
+<path d="M354.83 282.90 H360.83 M357.83 282.90 V277.71 M354.83 277.71 H360.83" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="357.83" cy="282.04" r="4" fill="#8a690d"/>
+<path d="M587.17 315.41 H593.17 M590.17 315.41 V314.25 M587.17 314.25 H593.17" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="590.17" cy="314.52" r="4" fill="#8a690d"/>
+<path d="M819.50 272.27 H825.50 M822.50 272.27 V266.30 M819.50 266.30 H825.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="822.50" cy="270.67" r="4" fill="#8a690d"/>
+<path d="M125.50 148.09 L357.83 282.04 L590.17 314.52 L822.50 270.67 " fill="none" stroke-width="2" stroke="#8a690d"/>
+<circle cx="407" cy="404" r="5" fill="#8a690d"/><text class="tick" x="419" y="409">P1-Adaptive</text>
+<text class="axis" x="85" y="418">Request P99 (ms)</text>
+<line x1="85" x2="842" y1="646.00" y2="646.00" stroke="#d7e1ea"/><text class="tick" x="76" y="650.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="602.40" y2="602.40" stroke="#d7e1ea"/><text class="tick" x="76" y="606.40" text-anchor="end">30</text>
+<line x1="85" x2="842" y1="558.80" y2="558.80" stroke="#d7e1ea"/><text class="tick" x="76" y="562.80" text-anchor="end">60</text>
+<line x1="85" x2="842" y1="515.20" y2="515.20" stroke="#d7e1ea"/><text class="tick" x="76" y="519.20" text-anchor="end">90</text>
+<line x1="85" x2="842" y1="471.60" y2="471.60" stroke="#d7e1ea"/><text class="tick" x="76" y="475.60" text-anchor="end">120</text>
+<line x1="85" x2="842" y1="428.00" y2="428.00" stroke="#d7e1ea"/><text class="tick" x="76" y="432.00" text-anchor="end">150</text>
+<text class="tick" x="115.00" y="668" text-anchor="middle">W1 uniform</text>
+<text class="tick" x="347.33" y="668" text-anchor="middle">W1 hot</text>
+<text class="tick" x="579.67" y="668" text-anchor="middle">W2 student hotspot</text>
+<text class="tick" x="812.00" y="668" text-anchor="middle">W4 mixed</text>
+<text class="axis" x="463.5" y="690" text-anchor="middle">Workload</text>
+<path d="M101.50 621.28 H107.50 M104.50 621.28 V620.25 M101.50 620.25 H107.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="104.50" cy="620.85" r="4" fill="#286498"/>
+<path d="M333.83 512.93 H339.83 M336.83 512.93 V509.26 M333.83 509.26 H339.83" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="336.83" cy="509.36" r="4" fill="#286498"/>
+<path d="M566.17 531.71 H572.17 M569.17 531.71 V477.34 M566.17 477.34 H572.17" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="569.17" cy="531.11" r="4" fill="#286498"/>
+<path d="M798.50 551.24 H804.50 M801.50 551.24 V545.06 M798.50 545.06 H804.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="801.50" cy="546.81" r="4" fill="#286498"/>
+<path d="M104.50 620.85 L336.83 509.36 L569.17 531.11 L801.50 546.81 " fill="none" stroke-width="2" stroke="#286498"/>
+<circle cx="92" cy="716" r="5" fill="#286498"/><text class="tick" x="104" y="721">B1</text>
+<path d="M108.50 619.78 H114.50 M111.50 619.78 V618.57 M108.50 618.57 H114.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="111.50" cy="619.66" r="4" fill="#137b62"/>
+<path d="M340.83 508.41 H346.83 M343.83 508.41 V494.83 M340.83 494.83 H346.83" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="343.83" cy="495.41" r="4" fill="#137b62"/>
+<path d="M573.17 530.40 H579.17 M576.17 530.40 V525.42 M573.17 525.42 H579.17" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="576.17" cy="526.60" r="4" fill="#137b62"/>
+<path d="M805.50 539.06 H811.50 M808.50 539.06 V537.86 M805.50 537.86 H811.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="808.50" cy="537.94" r="4" fill="#137b62"/>
+<path d="M111.50 619.66 L343.83 495.41 L576.17 526.60 L808.50 537.94 " fill="none" stroke-width="2" stroke="#137b62"/>
+<circle cx="197" cy="716" r="5" fill="#137b62"/><text class="tick" x="209" y="721">B4</text>
+<path d="M115.50 620.80 H121.50 M118.50 620.80 V617.04 M115.50 617.04 H121.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="118.50" cy="620.44" r="4" fill="#a73968"/>
+<path d="M347.83 528.32 H353.83 M350.83 528.32 V517.17 M347.83 517.17 H353.83" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="350.83" cy="520.24" r="4" fill="#a73968"/>
+<path d="M580.17 521.38 H586.17 M583.17 521.38 V518.44 M580.17 518.44 H586.17" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="583.17" cy="519.46" r="4" fill="#a73968"/>
+<path d="M812.50 564.81 H818.50 M815.50 564.81 V562.24 M812.50 562.24 H818.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="815.50" cy="564.24" r="4" fill="#a73968"/>
+<path d="M118.50 620.44 L350.83 520.24 L583.17 519.46 L815.50 564.24 " fill="none" stroke-width="2" stroke="#a73968"/>
+<circle cx="302" cy="716" r="5" fill="#a73968"/><text class="tick" x="314" y="721">P1-Fixed</text>
+<path d="M122.50 620.15 H128.50 M125.50 620.15 V619.18 M122.50 619.18 H128.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="125.50" cy="619.62" r="4" fill="#8a690d"/>
+<path d="M354.83 527.71 H360.83 M357.83 527.71 V515.98 M354.83 515.98 H360.83" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="357.83" cy="518.78" r="4" fill="#8a690d"/>
+<path d="M587.17 529.88 H593.17 M590.17 529.88 V522.90 M587.17 522.90 H593.17" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="590.17" cy="525.05" r="4" fill="#8a690d"/>
+<path d="M819.50 561.61 H825.50 M822.50 561.61 V555.53 M819.50 555.53 H825.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="822.50" cy="561.56" r="4" fill="#8a690d"/>
+<path d="M125.50 619.62 L357.83 518.78 L590.17 525.05 L822.50 561.56 " fill="none" stroke-width="2" stroke="#8a690d"/>
+<circle cx="407" cy="716" r="5" fill="#8a690d"/><text class="tick" x="419" y="721">P1-Adaptive</text>
+</svg>

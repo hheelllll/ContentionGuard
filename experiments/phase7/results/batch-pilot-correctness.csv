@@ -1,0 +1,15 @@
+strategy,scenario,result,logical_successes,physical_batch_ids,batch_outcomes,sqlstates,conservation,effects,i5,i6
+P1-Fixed,last_seat,PASS,1,[2],[COMMITTED],[],PASS,PASS,PASS,PASS
+P1-Fixed,timetable,PASS,2,"[3, 4]","[ROLLED_BACK, COMMITTED]","[, ]",PASS,PASS,PASS,PASS
+P1-Fixed,credits_and_ordered_students,PASS,2,"[3, 4]","[COMMITTED, ROLLED_BACK]","[, ]",PASS,PASS,PASS,PASS
+P1-Fixed,duplicate_apply,PASS,1,[2],[COMMITTED],[],PASS,PASS,PASS,PASS
+P1-Fixed,duplicate_approval,PASS,1,[2],[COMMITTED],[],PASS,PASS,NOT_VERIFIABLE,PASS
+P1-Fixed,approve_reject,PASS,1,[2],[COMMITTED],[],PASS,PASS,NOT_VERIFIABLE,PASS
+P1-Fixed,apply_approve_reject_drop,PASS,4,[2],[COMMITTED],[],PASS,PASS,PASS,PASS
+P1-Fixed,drop_then_approve,PASS,2,[2],[COMMITTED],[],PASS,PASS,PASS,PASS
+P1-Fixed,window_closes_between_requests,PASS,1,[2],[COMMITTED],[],PASS,PASS,PASS,PASS
+P1-Fixed,mid_batch_sql,PASS,0,[2],[ROLLED_BACK],[22012],PASS,PASS,NOT_VERIFIABLE,NOT_VERIFIABLE
+P1-Fixed,deferred_commit_failure,PASS,0,[2],[ROLLED_BACK],[23503],PASS,PASS,PASS,NOT_VERIFIABLE
+P1-Fixed,lost_commit_acknowledgement,PASS,0,[2],[UNKNOWN_COMMIT_OUTCOME],[08006],FAIL,FAIL,PASS,NOT_VERIFIABLE
+P1-Fixed,ready_lane_pool_release,PASS,2,[3],[COMMITTED],[],PASS,PASS,PASS,PASS
+B4/P1-Fixed,size_one_equivalence,PASS,2,,,,PASS,PASS,PASS,PASS

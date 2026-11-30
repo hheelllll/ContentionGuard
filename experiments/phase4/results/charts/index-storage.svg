@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="442" viewBox="0 0 980 442" role="img">
+<title>Extra index space by configuration</title><desc>All four tables  |  Relative to IDX0</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#162233">
+<text x="24.00" y="34" font-size="23" text-anchor="start">Extra index space by configuration</text>
+<text x="24.00" y="59" font-size="14" text-anchor="start">All four tables  |  Relative to IDX0</text>
+<rect x="161.00" y="78" width="12.00" height="12" fill="#334155"/>
+<text x="179.00" y="89" font-size="12" text-anchor="start">IDX0</text>
+<rect x="266.00" y="78" width="12.00" height="12" fill="#007e87"/>
+<text x="284.00" y="89" font-size="12" text-anchor="start">IDX1</text>
+<rect x="371.00" y="78" width="12.00" height="12" fill="#bd541b"/>
+<text x="389.00" y="89" font-size="12" text-anchor="start">IDX2</text>
+<rect x="476.00" y="78" width="12.00" height="12" fill="#6150a5"/>
+<text x="494.00" y="89" font-size="12" text-anchor="start">IDX3</text>
+<path d="M161.00 126V381" stroke="#8190a1"/>
+<text x="161.00" y="401" font-size="12" text-anchor="middle">0</text>
+<path d="M337.00 126V381" stroke="#dfe5eb"/>
+<text x="337.00" y="401" font-size="12" text-anchor="middle">5</text>
+<path d="M513.00 126V381" stroke="#dfe5eb"/>
+<text x="513.00" y="401" font-size="12" text-anchor="middle">10</text>
+<path d="M689.00 126V381" stroke="#dfe5eb"/>
+<text x="689.00" y="401" font-size="12" text-anchor="middle">15</text>
+<path d="M865.00 126V381" stroke="#dfe5eb"/>
+<text x="865.00" y="401" font-size="12" text-anchor="middle">20</text>
+<text x="513.00" y="427" font-size="13" text-anchor="middle">MiB</text>
+<text x="149.00" y="168" font-size="13" text-anchor="end">SMALL</text>
+<rect x="161.00" y="134" width="0.00" height="10" fill="#334155"/>
+<text x="166.00" y="143" font-size="11" text-anchor="start">0</text>
+<rect x="161.00" y="150" width="10.45" height="10" fill="#007e87"/>
+<text x="176.45" y="159" font-size="11" text-anchor="start">0.297</text>
+<rect x="161.00" y="166" width="3.85" height="10" fill="#bd541b"/>
+<text x="169.85" y="175" font-size="11" text-anchor="start">0.109</text>
+<rect x="161.00" y="182" width="14.30" height="10" fill="#6150a5"/>
+<text x="180.30" y="191" font-size="11" text-anchor="start">0.406</text>
+<text x="149.00" y="253" font-size="13" text-anchor="end">MEDIUM</text>
+<rect x="161.00" y="219" width="0.00" height="10" fill="#334155"/>
+<text x="166.00" y="228" font-size="11" text-anchor="start">0</text>
+<rect x="161.00" y="235" width="89.38" height="10" fill="#007e87"/>
+<text x="255.38" y="244" font-size="11" text-anchor="start">2.54</text>
+<rect x="161.00" y="251" width="27.50" height="10" fill="#bd541b"/>
+<text x="193.50" y="260" font-size="11" text-anchor="start">0.781</text>
+<rect x="161.00" y="267" width="116.88" height="10" fill="#6150a5"/>
+<text x="282.88" y="276" font-size="11" text-anchor="start">3.32</text>
+<text x="149.00" y="338" font-size="13" text-anchor="end">LARGE</text>
+<rect x="161.00" y="304" width="0.00" height="10" fill="#334155"/>
+<text x="166.00" y="313" font-size="11" text-anchor="start">0</text>
+<rect x="161.00" y="320" width="431.48" height="10" fill="#007e87"/>
+<text x="597.48" y="329" font-size="11" text-anchor="start">12.3</text>
+<rect x="161.00" y="336" width="131.45" height="10" fill="#bd541b"/>
+<text x="297.45" y="345" font-size="11" text-anchor="start">3.73</text>
+<rect x="161.00" y="352" width="562.93" height="10" fill="#6150a5"/>
+<text x="728.93" y="361" font-size="11" text-anchor="start">16</text>
+</g></svg>

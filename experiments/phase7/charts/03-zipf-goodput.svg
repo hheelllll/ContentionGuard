@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img">
+  <title>Goodput over contention</title><desc>W1 • 32 workers • three runs per point</desc>
+  <style>text{font-family:'Segoe UI',sans-serif;fill:#15253a} .tick{font-size:13px} .axis{font-size:13px;font-weight:600}</style>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="42" y="44" font-size="26" font-weight="700">Goodput over contention</text>
+  <text x="42" y="69" font-size="14">W1 • 32 workers • three runs per point</text>
+<text class="axis" x="85" y="106">Commits / second</text>
+<line x1="85" x2="842" y1="366.00" y2="366.00" stroke="#d7e1ea"/><text class="tick" x="76" y="370.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="316.00" y2="316.00" stroke="#d7e1ea"/><text class="tick" x="76" y="320.00" text-anchor="end">1000</text>
+<line x1="85" x2="842" y1="266.00" y2="266.00" stroke="#d7e1ea"/><text class="tick" x="76" y="270.00" text-anchor="end">2000</text>
+<line x1="85" x2="842" y1="216.00" y2="216.00" stroke="#d7e1ea"/><text class="tick" x="76" y="220.00" text-anchor="end">3000</text>
+<line x1="85" x2="842" y1="166.00" y2="166.00" stroke="#d7e1ea"/><text class="tick" x="76" y="170.00" text-anchor="end">4000</text>
+<line x1="85" x2="842" y1="116.00" y2="116.00" stroke="#d7e1ea"/><text class="tick" x="76" y="120.00" text-anchor="end">5000</text>
+<text class="tick" x="115.00" y="388" text-anchor="middle">0.0</text>
+<text class="tick" x="463.50" y="388" text-anchor="middle">0.8</text>
+<text class="tick" x="812.00" y="388" text-anchor="middle">1.2</text>
+<text class="axis" x="463.5" y="410" text-anchor="middle">Zipf θ</text>
+<path d="M94.50 145.86 H100.50 M97.50 145.86 V130.56 M94.50 130.56 H100.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="97.50" cy="139.31" r="4" fill="#286498"/>
+<path d="M443.00 272.76 H449.00 M446.00 272.76 V262.28 M443.00 262.28 H449.00" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="446.00" cy="269.03" r="4" fill="#286498"/>
+<path d="M791.50 312.06 H797.50 M794.50 312.06 V311.39 M791.50 311.39 H797.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="794.50" cy="311.76" r="4" fill="#286498"/>
+<path d="M97.50 139.31 L446.00 269.03 L794.50 311.76 " fill="none" stroke-width="2" stroke="#286498"/>
+<circle cx="92" cy="436" r="5" fill="#286498"/><text class="tick" x="104" y="441">B1</text>
+<path d="M101.50 224.86 H107.50 M104.50 224.86 V218.12 M101.50 218.12 H107.50" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="104.50" cy="221.68" r="4" fill="#b65325"/>
+<path d="M450.00 273.10 H456.00 M453.00 273.10 V264.19 M450.00 264.19 H456.00" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="453.00" cy="271.78" r="4" fill="#b65325"/>
+<path d="M798.50 305.20 H804.50 M801.50 305.20 V303.06 M798.50 303.06 H804.50" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="801.50" cy="304.02" r="4" fill="#b65325"/>
+<path d="M104.50 221.68 L453.00 271.78 L801.50 304.02 " fill="none" stroke-width="2" stroke="#b65325"/>
+<circle cx="197" cy="436" r="5" fill="#b65325"/><text class="tick" x="209" y="441">B2</text>
+<path d="M108.50 338.78 H114.50 M111.50 338.78 V336.67 M108.50 336.67 H114.50" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="111.50" cy="338.44" r="4" fill="#7857a7"/>
+<path d="M457.00 334.19 H463.00 M460.00 334.19 V332.04 M457.00 332.04 H463.00" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="460.00" cy="333.35" r="4" fill="#7857a7"/>
+<path d="M805.50 337.44 H811.50 M808.50 337.44 V336.61 M805.50 336.61 H811.50" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="808.50" cy="337.07" r="4" fill="#7857a7"/>
+<path d="M111.50 338.44 L460.00 333.35 L808.50 337.07 " fill="none" stroke-width="2" stroke="#7857a7"/>
+<circle cx="302" cy="436" r="5" fill="#7857a7"/><text class="tick" x="314" y="441">B3</text>
+<path d="M115.50 153.34 H121.50 M118.50 153.34 V151.01 M115.50 151.01 H121.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="118.50" cy="152.82" r="4" fill="#137b62"/>
+<path d="M464.00 279.20 H470.00 M467.00 279.20 V277.58 M464.00 277.58 H470.00" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="467.00" cy="278.75" r="4" fill="#137b62"/>
+<path d="M812.50 316.68 H818.50 M815.50 316.68 V312.14 M812.50 312.14 H818.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="815.50" cy="316.30" r="4" fill="#137b62"/>
+<path d="M118.50 152.82 L467.00 278.75 L815.50 316.30 " fill="none" stroke-width="2" stroke="#137b62"/>
+<circle cx="407" cy="436" r="5" fill="#137b62"/><text class="tick" x="419" y="441">B4</text>
+<path d="M122.50 161.97 H128.50 M125.50 161.97 V151.16 M122.50 151.16 H128.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="125.50" cy="153.99" r="4" fill="#a73968"/>
+<path d="M471.00 261.74 H477.00 M474.00 261.74 V253.35 M471.00 253.35 H477.00" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="474.00" cy="259.55" r="4" fill="#a73968"/>
+<path d="M819.50 306.75 H825.50 M822.50 306.75 V302.04 M819.50 302.04 H825.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="822.50" cy="305.96" r="4" fill="#a73968"/>
+<path d="M125.50 153.99 L474.00 259.55 L822.50 305.96 " fill="none" stroke-width="2" stroke="#a73968"/>
+<circle cx="512" cy="436" r="5" fill="#a73968"/><text class="tick" x="524" y="441">P1-Fixed</text>
+<path d="M129.50 154.29 H135.50 M132.50 154.29 V151.87 M129.50 151.87 H135.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="132.50" cy="152.80" r="4" fill="#8a690d"/>
+<path d="M478.00 261.26 H484.00 M481.00 261.26 V261.09 M478.00 261.09 H484.00" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="481.00" cy="261.22" r="4" fill="#8a690d"/>
+<path d="M826.50 307.40 H832.50 M829.50 307.40 V301.45 M826.50 301.45 H832.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="829.50" cy="306.41" r="4" fill="#8a690d"/>
+<path d="M132.50 152.80 L481.00 261.22 L829.50 306.41 " fill="none" stroke-width="2" stroke="#8a690d"/>
+<circle cx="617" cy="436" r="5" fill="#8a690d"/><text class="tick" x="629" y="441">P1-Adaptive</text>
+</svg>

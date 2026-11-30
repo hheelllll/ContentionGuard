@@ -1,0 +1,1 @@
+DROP INDEX idx_applications_course_status, idx_applications_student_status;

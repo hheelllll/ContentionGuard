@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="601" viewBox="0 0 980 601" role="img">
+<title>Query execution time as data grows</title><desc>IDX0  |  One parameter case per query  |  Median of 10 primary measurements</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#162233">
+<text x="24.00" y="34" font-size="23" text-anchor="start">Query execution time as data grows</text>
+<text x="24.00" y="59" font-size="14" text-anchor="start">IDX0  |  One parameter case per query  |  Median of 10 primary measurements</text>
+<rect x="161.00" y="78" width="12.00" height="12" fill="#334155"/>
+<text x="179.00" y="89" font-size="12" text-anchor="start">SMALL</text>
+<rect x="266.00" y="78" width="12.00" height="12" fill="#007e87"/>
+<text x="284.00" y="89" font-size="12" text-anchor="start">MEDIUM</text>
+<rect x="371.00" y="78" width="12.00" height="12" fill="#bd541b"/>
+<text x="389.00" y="89" font-size="12" text-anchor="start">LARGE</text>
+<path d="M161.00 126V540" stroke="#8190a1"/>
+<text x="161.00" y="560" font-size="12" text-anchor="middle">0.01</text>
+<path d="M301.80 126V540" stroke="#dfe5eb"/>
+<text x="301.80" y="560" font-size="12" text-anchor="middle">0.1</text>
+<path d="M442.60 126V540" stroke="#dfe5eb"/>
+<text x="442.60" y="560" font-size="12" text-anchor="middle">1</text>
+<path d="M583.40 126V540" stroke="#dfe5eb"/>
+<text x="583.40" y="560" font-size="12" text-anchor="middle">10</text>
+<path d="M724.20 126V540" stroke="#dfe5eb"/>
+<text x="724.20" y="560" font-size="12" text-anchor="middle">100</text>
+<path d="M865.00 126V540" stroke="#dfe5eb"/>
+<text x="865.00" y="560" font-size="12" text-anchor="middle">1000</text>
+<text x="513.00" y="586" font-size="13" text-anchor="middle">milliseconds (log scale)</text>
+<text x="149.00" y="160" font-size="13" text-anchor="end">Q1 / conflict</text>
+<rect x="161.00" y="134" width="80.82" height="10" fill="#334155"/>
+<text x="246.82" y="143" font-size="11" text-anchor="start">0.0375</text>
+<rect x="161.00" y="150" width="97.18" height="10" fill="#007e87"/>
+<text x="263.18" y="159" font-size="11" text-anchor="start">0.049</text>
+<rect x="161.00" y="166" width="122.39" height="10" fill="#bd541b"/>
+<text x="288.39" y="175" font-size="11" text-anchor="start">0.074</text>
+<text x="149.00" y="229" font-size="13" text-anchor="end">Q2 / heavy</text>
+<rect x="161.00" y="203" width="217.05" height="10" fill="#334155"/>
+<text x="383.05" y="212" font-size="11" text-anchor="start">0.348</text>
+<rect x="161.00" y="219" width="360.02" height="10" fill="#007e87"/>
+<text x="526.02" y="228" font-size="11" text-anchor="start">3.61</text>
+<rect x="161.00" y="235" width="558.99" height="10" fill="#bd541b"/>
+<text x="724.99" y="244" font-size="11" text-anchor="start">93.3</text>
+<text x="149.00" y="298" font-size="13" text-anchor="end">Q3 / typical</text>
+<rect x="161.00" y="272" width="183.03" height="10" fill="#334155"/>
+<text x="349.03" y="281" font-size="11" text-anchor="start">0.2</text>
+<rect x="161.00" y="288" width="283.94" height="10" fill="#007e87"/>
+<text x="449.94" y="297" font-size="11" text-anchor="start">1.04</text>
+<rect x="161.00" y="304" width="378.72" height="10" fill="#bd541b"/>
+<text x="544.72" y="313" font-size="11" text-anchor="start">4.9</text>
+<text x="149.00" y="367" font-size="13" text-anchor="end">Q4 / all</text>
+<rect x="161.00" y="341" width="342.12" height="10" fill="#334155"/>
+<text x="508.12" y="350" font-size="11" text-anchor="start">2.69</text>
+<rect x="161.00" y="357" width="487.92" height="10" fill="#007e87"/>
+<text x="653.92" y="366" font-size="11" text-anchor="start">29.2</text>
+<rect x="161.00" y="373" width="585.05" height="10" fill="#bd541b"/>
+<text x="751.05" y="382" font-size="11" text-anchor="start">143</text>
+<text x="149.00" y="436" font-size="13" text-anchor="end">Q5 / typical</text>
+<rect x="161.00" y="410" width="80.82" height="10" fill="#334155"/>
+<text x="246.82" y="419" font-size="11" text-anchor="start">0.0375</text>
+<rect x="161.00" y="426" width="118.99" height="10" fill="#007e87"/>
+<text x="284.99" y="435" font-size="11" text-anchor="start">0.07</text>
+<rect x="161.00" y="442" width="111.07" height="10" fill="#bd541b"/>
+<text x="277.07" y="451" font-size="11" text-anchor="start">0.0615</text>
+<text x="149.00" y="505" font-size="13" text-anchor="end">Q6 / hot</text>
+<rect x="161.00" y="479" width="194.46" height="10" fill="#334155"/>
+<text x="360.46" y="488" font-size="11" text-anchor="start">0.241</text>
+<rect x="161.00" y="495" width="282.51" height="10" fill="#007e87"/>
+<text x="448.51" y="504" font-size="11" text-anchor="start">1.02</text>
+<rect x="161.00" y="511" width="381.75" height="10" fill="#bd541b"/>
+<text x="547.75" y="520" font-size="11" text-anchor="start">5.14</text>
+</g></svg>

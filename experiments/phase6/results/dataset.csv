@@ -1,0 +1,2 @@
+scale,seed,base_date,schema,fingerprint,load_seconds,background_students,background_courses,background_applications,total_students,total_admins,total_courses,total_periods,total_applications,pending,confirmed,rejected,dropped,active_courses,active_seed_pending,active_seed_confirmed,write_student_slice,window_start,window_end
+LARGE,42,2026-11-25,cg_phase6_run_493eca565b9c,5121be173450964b0615981c92a18be5dec76e3e90cfdc3df585f2abcde5a9c2,10.1180546,50000,5000,500000,50000,20,6597,9,508044,96366,101727,230053,79898,1597,6731,1313,5858,2026-11-01T00:00Z,2100-01-01T00:00Z

@@ -1,0 +1,38 @@
+setting,value
+java,21.0.9+1-b1163.86
+pgjdbc,42.7.8
+prepareThreshold,0
+os,Windows 11 10.0 amd64
+logical_processors,32
+physical_memory_bytes,16299315200
+processor,AMD Ryzen 9 9955HX 16-Core Processor
+postgresql,16.16
+warmups,3
+primary_measurements,10
+autovacuum,on
+block_size,8192
+cpu_index_tuple_cost,0.005
+cpu_tuple_cost,0.01
+default_statistics_target,100
+effective_cache_size,524288 8kB
+enable_bitmapscan,on
+enable_indexonlyscan,on
+enable_indexscan,on
+enable_seqscan,on
+jit,on
+jit_above_cost,100000
+maintenance_work_mem,65536 kB
+max_parallel_workers,8
+max_parallel_workers_per_gather,2
+parallel_setup_cost,1000
+parallel_tuple_cost,0.1
+plan_cache_mode,auto
+random_page_cost,4
+seq_page_cost,1
+server_encoding,UTF8
+server_version,16.16
+shared_buffers,16384 8kB
+TimeZone,UTC
+track_io_timing,off
+transaction_isolation,read committed
+work_mem,4096 kB

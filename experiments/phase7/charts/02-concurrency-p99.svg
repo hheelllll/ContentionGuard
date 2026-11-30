@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img">
+  <title>Tail latency over concurrency</title><desc>W1 • θ 1.2 • median with min–max across three runs</desc>
+  <style>text{font-family:'Segoe UI',sans-serif;fill:#15253a} .tick{font-size:13px} .axis{font-size:13px;font-weight:600}</style>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="42" y="44" font-size="26" font-weight="700">Tail latency over concurrency</text>
+  <text x="42" y="69" font-size="14">W1 • θ 1.2 • median with min–max across three runs</text>
+<text class="axis" x="85" y="106">Request P99 (ms)</text>
+<line x1="85" x2="842" y1="366.00" y2="366.00" stroke="#d7e1ea"/><text class="tick" x="76" y="370.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="316.00" y2="316.00" stroke="#d7e1ea"/><text class="tick" x="76" y="320.00" text-anchor="end">80</text>
+<line x1="85" x2="842" y1="266.00" y2="266.00" stroke="#d7e1ea"/><text class="tick" x="76" y="270.00" text-anchor="end">160</text>
+<line x1="85" x2="842" y1="216.00" y2="216.00" stroke="#d7e1ea"/><text class="tick" x="76" y="220.00" text-anchor="end">240</text>
+<line x1="85" x2="842" y1="166.00" y2="166.00" stroke="#d7e1ea"/><text class="tick" x="76" y="170.00" text-anchor="end">320</text>
+<line x1="85" x2="842" y1="116.00" y2="116.00" stroke="#d7e1ea"/><text class="tick" x="76" y="120.00" text-anchor="end">400</text>
+<text class="tick" x="115.00" y="388" text-anchor="middle">1</text>
+<text class="tick" x="254.40" y="388" text-anchor="middle">4</text>
+<text class="tick" x="393.80" y="388" text-anchor="middle">8</text>
+<text class="tick" x="533.20" y="388" text-anchor="middle">16</text>
+<text class="tick" x="672.60" y="388" text-anchor="middle">32</text>
+<text class="tick" x="812.00" y="388" text-anchor="middle">64</text>
+<text class="axis" x="463.5" y="410" text-anchor="middle">Workers</text>
+<path d="M94.50 363.60 H100.50 M97.50 363.60 V363.09 M94.50 363.09 H100.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="97.50" cy="363.28" r="4" fill="#286498"/>
+<path d="M233.90 360.13 H239.90 M236.90 360.13 V359.79 M233.90 359.79 H239.90" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="236.90" cy="359.80" r="4" fill="#286498"/>
+<path d="M373.30 353.90 H379.30 M376.30 353.90 V352.76 M373.30 352.76 H379.30" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="376.30" cy="353.29" r="4" fill="#286498"/>
+<path d="M512.70 337.99 H518.70 M515.70 337.99 V336.46 M512.70 336.46 H518.70" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="515.70" cy="337.37" r="4" fill="#286498"/>
+<path d="M652.10 308.77 H658.10 M655.10 308.77 V307.20 M652.10 307.20 H658.10" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="655.10" cy="307.24" r="4" fill="#286498"/>
+<path d="M791.50 196.09 H797.50 M794.50 196.09 V141.11 M791.50 141.11 H797.50" fill="none" opacity=".5" stroke="#286498"/>
+<circle cx="794.50" cy="185.75" r="4" fill="#286498"/>
+<path d="M97.50 363.28 L236.90 359.80 L376.30 353.29 L515.70 337.37 L655.10 307.24 L794.50 185.75 " fill="none" stroke-width="2" stroke="#286498"/>
+<circle cx="92" cy="436" r="5" fill="#286498"/><text class="tick" x="104" y="441">B1</text>
+<path d="M101.50 363.31 H107.50 M104.50 363.31 V362.91 M101.50 362.91 H107.50" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="104.50" cy="363.22" r="4" fill="#b65325"/>
+<path d="M240.90 339.50 H246.90 M243.90 339.50 V337.55 M240.90 337.55 H246.90" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="243.90" cy="339.39" r="4" fill="#b65325"/>
+<path d="M380.30 337.33 H386.30 M383.30 337.33 V330.94 M380.30 330.94 H386.30" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="383.30" cy="334.01" r="4" fill="#b65325"/>
+<path d="M519.70 334.80 H525.70 M522.70 334.80 V330.30 M519.70 330.30 H525.70" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="522.70" cy="331.34" r="4" fill="#b65325"/>
+<path d="M659.10 330.46 H665.10 M662.10 330.46 V328.81 M659.10 328.81 H665.10" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="662.10" cy="329.66" r="4" fill="#b65325"/>
+<path d="M798.50 319.79 H804.50 M801.50 319.79 V317.70 M798.50 317.70 H804.50" fill="none" opacity=".5" stroke="#b65325"/>
+<circle cx="801.50" cy="319.09" r="4" fill="#b65325"/>
+<path d="M104.50 363.22 L243.90 339.39 L383.30 334.01 L522.70 331.34 L662.10 329.66 L801.50 319.09 " fill="none" stroke-width="2" stroke="#b65325"/>
+<circle cx="197" cy="436" r="5" fill="#b65325"/><text class="tick" x="209" y="441">B2</text>
+<path d="M108.50 363.46 H114.50 M111.50 363.46 V363.13 M108.50 363.13 H114.50" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="111.50" cy="363.39" r="4" fill="#7857a7"/>
+<path d="M247.90 337.58 H253.90 M250.90 337.58 V334.62 M247.90 334.62 H253.90" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="250.90" cy="337.39" r="4" fill="#7857a7"/>
+<path d="M387.30 336.68 H393.30 M390.30 336.68 V334.19 M387.30 334.19 H393.30" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="390.30" cy="335.18" r="4" fill="#7857a7"/>
+<path d="M526.70 333.89 H532.70 M529.70 333.89 V332.29 M526.70 332.29 H532.70" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="529.70" cy="332.65" r="4" fill="#7857a7"/>
+<path d="M666.10 330.07 H672.10 M669.10 330.07 V325.32 M666.10 325.32 H672.10" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="669.10" cy="328.26" r="4" fill="#7857a7"/>
+<path d="M805.50 317.88 H811.50 M808.50 317.88 V315.92 M805.50 315.92 H811.50" fill="none" opacity=".5" stroke="#7857a7"/>
+<circle cx="808.50" cy="316.57" r="4" fill="#7857a7"/>
+<path d="M111.50 363.39 L250.90 337.39 L390.30 335.18 L529.70 332.65 L669.10 328.26 L808.50 316.57 " fill="none" stroke-width="2" stroke="#7857a7"/>
+<circle cx="302" cy="436" r="5" fill="#7857a7"/><text class="tick" x="314" y="441">B3</text>
+<path d="M115.50 363.42 H121.50 M118.50 363.42 V363.22 M115.50 363.22 H121.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="118.50" cy="363.37" r="4" fill="#137b62"/>
+<path d="M254.90 359.05 H260.90 M257.90 359.05 V358.63 M254.90 358.63 H260.90" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="257.90" cy="358.96" r="4" fill="#137b62"/>
+<path d="M394.30 351.52 H400.30 M397.30 351.52 V350.93 M394.30 350.93 H400.30" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="397.30" cy="351.12" r="4" fill="#137b62"/>
+<path d="M533.70 335.11 H539.70 M536.70 335.11 V334.47 M533.70 334.47 H539.70" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="536.70" cy="334.74" r="4" fill="#137b62"/>
+<path d="M673.10 306.83 H679.10 M676.10 306.83 V300.99 M673.10 300.99 H679.10" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="676.10" cy="301.24" r="4" fill="#137b62"/>
+<path d="M812.50 246.95 H818.50 M815.50 246.95 V235.13 M812.50 235.13 H818.50" fill="none" opacity=".5" stroke="#137b62"/>
+<circle cx="815.50" cy="236.50" r="4" fill="#137b62"/>
+<path d="M118.50 363.37 L257.90 358.96 L397.30 351.12 L536.70 334.74 L676.10 301.24 L815.50 236.50 " fill="none" stroke-width="2" stroke="#137b62"/>
+<circle cx="407" cy="436" r="5" fill="#137b62"/><text class="tick" x="419" y="441">B4</text>
+<path d="M122.50 363.25 H128.50 M125.50 363.25 V362.99 M122.50 362.99 H128.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="125.50" cy="363.21" r="4" fill="#a73968"/>
+<path d="M261.90 359.61 H267.90 M264.90 359.61 V358.96 M261.90 358.96 H267.90" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="264.90" cy="358.97" r="4" fill="#a73968"/>
+<path d="M401.30 353.75 H407.30 M404.30 353.75 V352.02 M401.30 352.02 H407.30" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="404.30" cy="352.92" r="4" fill="#a73968"/>
+<path d="M540.70 341.74 H546.70 M543.70 341.74 V339.28 M540.70 339.28 H546.70" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="543.70" cy="339.45" r="4" fill="#a73968"/>
+<path d="M680.10 315.39 H686.10 M683.10 315.39 V310.60 M680.10 310.60 H686.10" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="683.10" cy="311.92" r="4" fill="#a73968"/>
+<path d="M819.50 258.41 H825.50 M822.50 258.41 V254.06 M819.50 254.06 H825.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="822.50" cy="257.70" r="4" fill="#a73968"/>
+<path d="M125.50 363.21 L264.90 358.97 L404.30 352.92 L543.70 339.45 L683.10 311.92 L822.50 257.70 " fill="none" stroke-width="2" stroke="#a73968"/>
+<circle cx="512" cy="436" r="5" fill="#a73968"/><text class="tick" x="524" y="441">P1-Fixed</text>
+<path d="M129.50 363.36 H135.50 M132.50 363.36 V363.28 M129.50 363.28 H135.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="132.50" cy="363.34" r="4" fill="#8a690d"/>
+<path d="M268.90 359.71 H274.90 M271.90 359.71 V358.80 M268.90 358.80 H274.90" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="271.90" cy="359.57" r="4" fill="#8a690d"/>
+<path d="M408.30 353.25 H414.30 M411.30 353.25 V351.59 M408.30 351.59 H414.30" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="411.30" cy="352.44" r="4" fill="#8a690d"/>
+<path d="M547.70 339.13 H553.70 M550.70 339.13 V337.41 M547.70 337.41 H553.70" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="550.70" cy="337.83" r="4" fill="#8a690d"/>
+<path d="M687.10 315.13 H693.10 M690.10 315.13 V310.09 M687.10 310.09 H693.10" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="690.10" cy="311.29" r="4" fill="#8a690d"/>
+<path d="M826.50 265.77 H832.50 M829.50 265.77 V254.23 M826.50 254.23 H832.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="829.50" cy="259.33" r="4" fill="#8a690d"/>
+<path d="M132.50 363.34 L271.90 359.57 L411.30 352.44 L550.70 337.83 L690.10 311.29 L829.50 259.33 " fill="none" stroke-width="2" stroke="#8a690d"/>
+<circle cx="617" cy="436" r="5" fill="#8a690d"/><text class="tick" x="629" y="441">P1-Adaptive</text>
+</svg>

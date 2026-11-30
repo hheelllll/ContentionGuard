@@ -1,0 +1,18 @@
+Measured plan: plans/LARGE/IDX0/Q2-heavy-6.json
+Gather Merge  (estimated rows=16, actual rows=150, loops=1, shared hit=7460, shared read=0)
+  Sort  (estimated rows=8, actual rows=50, loops=3, shared hit=7460, shared read=0)
+    Sort Method: quicksort
+    Sort Key: ["a.application_id"]
+    Nested Loop  (estimated rows=8, actual rows=50, loops=3, shared hit=7444, shared read=0)
+      Join Type: Inner
+      Nested Loop  (estimated rows=8, actual rows=50, loops=3, shared hit=6994, shared read=0)
+        Join Type: Inner
+        Seq Scan on course_applications  (estimated rows=8, actual rows=50, loops=3, shared hit=6544, shared read=0)
+          Filter: (student_id = '1416'::bigint)
+          Rows Removed by Filter: 166617
+        Index Scan on users using users_pkey  (estimated rows=1, actual rows=1, loops=150, shared hit=450, shared read=0)
+          Index Cond: (user_id = '1416'::bigint)
+      Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=1, loops=150, shared hit=450, shared read=0)
+        Index Cond: ((course_id)::text = (a.course_id)::text)
+Planning Time: 0.243 ms
+Execution Time: 92.978 ms

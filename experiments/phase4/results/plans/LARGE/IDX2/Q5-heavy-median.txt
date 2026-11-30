@@ -1,0 +1,14 @@
+Measured plan: plans/LARGE/IDX2/Q5-heavy-5.json
+Aggregate  (estimated rows=1, actual rows=1, loops=1, shared hit=83, shared read=0)
+  Strategy: Plain
+  Nested Loop  (estimated rows=1, actual rows=6, loops=1, shared hit=83, shared read=0)
+    Join Type: Inner
+    Index Only Scan on course_applications using idx_applications_confirmed_student  (estimated rows=4, actual rows=26, loops=1, shared hit=5, shared read=0)
+      Index Cond: (student_id = '1686'::bigint)
+      Heap Fetches: 0
+    Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=0, loops=26, shared hit=78, shared read=0)
+      Index Cond: ((course_id)::text = (a.course_id)::text)
+      Filter: (period_id = 8)
+      Rows Removed by Filter: 1
+Planning Time: 0.283 ms
+Execution Time: 0.162 ms

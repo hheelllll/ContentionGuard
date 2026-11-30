@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1084" viewBox="0 0 980 1084" role="img">
+<title>Speedup relative to IDX0</title><desc>LARGE  |  Above 1× is faster  |  Below 1× is slower</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#162233">
+<text x="24.00" y="34" font-size="23" text-anchor="start">Speedup relative to IDX0</text>
+<text x="24.00" y="59" font-size="14" text-anchor="start">LARGE  |  Above 1× is faster  |  Below 1× is slower</text>
+<rect x="161.00" y="78" width="12.00" height="12" fill="#007e87"/>
+<text x="179.00" y="89" font-size="12" text-anchor="start">IDX1</text>
+<rect x="266.00" y="78" width="12.00" height="12" fill="#bd541b"/>
+<text x="284.00" y="89" font-size="12" text-anchor="start">IDX2</text>
+<rect x="371.00" y="78" width="12.00" height="12" fill="#6150a5"/>
+<text x="389.00" y="89" font-size="12" text-anchor="start">IDX3</text>
+<path d="M161.00 126V1023" stroke="#dfe5eb"/>
+<text x="161.00" y="1043" font-size="12" text-anchor="middle">0.1</text>
+<path d="M301.80 126V1023" stroke="#8190a1"/>
+<text x="301.80" y="1043" font-size="12" text-anchor="middle">1</text>
+<path d="M442.60 126V1023" stroke="#dfe5eb"/>
+<text x="442.60" y="1043" font-size="12" text-anchor="middle">10</text>
+<path d="M583.40 126V1023" stroke="#dfe5eb"/>
+<text x="583.40" y="1043" font-size="12" text-anchor="middle">100</text>
+<path d="M724.20 126V1023" stroke="#dfe5eb"/>
+<text x="724.20" y="1043" font-size="12" text-anchor="middle">1000</text>
+<path d="M865.00 126V1023" stroke="#dfe5eb"/>
+<text x="865.00" y="1043" font-size="12" text-anchor="middle">10000</text>
+<text x="513.00" y="1069" font-size="13" text-anchor="middle">speedup (×, log scale)</text>
+<text x="149.00" y="160" font-size="13" text-anchor="end">Q1 / conflict</text>
+<rect x="301.80" y="134" width="19.27" height="10" fill="#007e87"/>
+<text x="326.07" y="143" font-size="11" text-anchor="start">1.37</text>
+<rect x="301.80" y="150" width="23.97" height="10" fill="#bd541b"/>
+<text x="330.77" y="159" font-size="11" text-anchor="start">1.48</text>
+<rect x="301.80" y="166" width="25.84" height="10" fill="#6150a5"/>
+<text x="332.64" y="175" font-size="11" text-anchor="start">1.53</text>
+<text x="149.00" y="229" font-size="13" text-anchor="end">Q1 / clear</text>
+<rect x="301.80" y="203" width="40.54" height="10" fill="#007e87"/>
+<text x="347.34" y="212" font-size="11" text-anchor="start">1.94</text>
+<rect x="301.80" y="219" width="27.02" height="10" fill="#bd541b"/>
+<text x="333.82" y="228" font-size="11" text-anchor="start">1.56</text>
+<rect x="301.80" y="235" width="10.90" height="10" fill="#6150a5"/>
+<text x="317.70" y="244" font-size="11" text-anchor="start">1.2</text>
+<text x="149.00" y="298" font-size="13" text-anchor="end">Q2 / typical</text>
+<rect x="301.80" y="272" width="430.79" height="10" fill="#007e87"/>
+<text x="737.59" y="281" font-size="11" text-anchor="start">1150</text>
+<rect x="301.25" y="288" width="0.55" height="10" fill="#bd541b"/>
+<text x="296.25" y="297" font-size="11" text-anchor="end">0.991</text>
+<rect x="301.80" y="304" width="431.17" height="10" fill="#6150a5"/>
+<text x="737.97" y="313" font-size="11" text-anchor="start">1150</text>
+<text x="149.00" y="367" font-size="13" text-anchor="end">Q2 / heavy</text>
+<rect x="301.80" y="341" width="296.89" height="10" fill="#007e87"/>
+<text x="603.69" y="350" font-size="11" text-anchor="start">128</text>
+<rect x="301.74" y="357" width="0.06" height="10" fill="#bd541b"/>
+<text x="296.74" y="366" font-size="11" text-anchor="end">0.999</text>
+<rect x="301.80" y="373" width="295.47" height="10" fill="#6150a5"/>
+<text x="602.27" y="382" font-size="11" text-anchor="start">125</text>
+<text x="149.00" y="436" font-size="13" text-anchor="end">Q3 / typical</text>
+<rect x="301.80" y="410" width="231.27" height="10" fill="#007e87"/>
+<text x="538.07" y="419" font-size="11" text-anchor="start">43.9</text>
+<rect x="301.80" y="426" width="230.99" height="10" fill="#bd541b"/>
+<text x="537.79" y="435" font-size="11" text-anchor="start">43.7</text>
+<rect x="301.80" y="442" width="254.70" height="10" fill="#6150a5"/>
+<text x="561.50" y="451" font-size="11" text-anchor="start">64.4</text>
+<text x="149.00" y="505" font-size="13" text-anchor="end">Q3 / hot</text>
+<rect x="301.80" y="479" width="176.35" height="10" fill="#007e87"/>
+<text x="483.15" y="488" font-size="11" text-anchor="start">17.9</text>
+<rect x="301.80" y="495" width="160.69" height="10" fill="#bd541b"/>
+<text x="467.49" y="504" font-size="11" text-anchor="start">13.8</text>
+<rect x="301.80" y="511" width="178.25" height="10" fill="#6150a5"/>
+<text x="485.05" y="520" font-size="11" text-anchor="start">18.4</text>
+<text x="149.00" y="574" font-size="13" text-anchor="end">Q4 / single</text>
+<rect x="301.80" y="548" width="302.82" height="10" fill="#007e87"/>
+<text x="609.62" y="557" font-size="11" text-anchor="start">141</text>
+<rect x="301.80" y="564" width="0.15" height="10" fill="#bd541b"/>
+<text x="306.95" y="573" font-size="11" text-anchor="start">1</text>
+<rect x="301.80" y="580" width="301.70" height="10" fill="#6150a5"/>
+<text x="608.50" y="589" font-size="11" text-anchor="start">139</text>
+<text x="149.00" y="643" font-size="13" text-anchor="end">Q4 / empty</text>
+<rect x="301.80" y="617" width="416.84" height="10" fill="#007e87"/>
+<text x="723.64" y="626" font-size="11" text-anchor="start">913</text>
+<rect x="301.46" y="633" width="0.34" height="10" fill="#bd541b"/>
+<text x="296.46" y="642" font-size="11" text-anchor="end">0.994</text>
+<rect x="301.80" y="649" width="422.23" height="10" fill="#6150a5"/>
+<text x="729.03" y="658" font-size="11" text-anchor="start">997</text>
+<text x="149.00" y="712" font-size="13" text-anchor="end">Q4 / all</text>
+<rect x="298.21" y="686" width="3.59" height="10" fill="#007e87"/>
+<text x="293.21" y="695" font-size="11" text-anchor="end">0.943</text>
+<rect x="298.25" y="702" width="3.55" height="10" fill="#bd541b"/>
+<text x="293.25" y="711" font-size="11" text-anchor="end">0.944</text>
+<rect x="299.32" y="718" width="2.48" height="10" fill="#6150a5"/>
+<text x="294.32" y="727" font-size="11" text-anchor="end">0.96</text>
+<text x="149.00" y="781" font-size="13" text-anchor="end">Q5 / typical</text>
+<rect x="301.80" y="755" width="17.10" height="10" fill="#007e87"/>
+<text x="323.90" y="764" font-size="11" text-anchor="start">1.32</text>
+<rect x="301.80" y="771" width="22.60" height="10" fill="#bd541b"/>
+<text x="329.40" y="780" font-size="11" text-anchor="start">1.45</text>
+<rect x="301.80" y="787" width="19.10" height="10" fill="#6150a5"/>
+<text x="325.90" y="796" font-size="11" text-anchor="start">1.37</text>
+<text x="149.00" y="850" font-size="13" text-anchor="end">Q5 / heavy</text>
+<rect x="301.80" y="824" width="8.96" height="10" fill="#007e87"/>
+<text x="315.76" y="833" font-size="11" text-anchor="start">1.16</text>
+<rect x="301.80" y="840" width="22.44" height="10" fill="#bd541b"/>
+<text x="329.24" y="849" font-size="11" text-anchor="start">1.44</text>
+<rect x="301.80" y="856" width="41.40" height="10" fill="#6150a5"/>
+<text x="348.20" y="865" font-size="11" text-anchor="start">1.97</text>
+<text x="149.00" y="919" font-size="13" text-anchor="end">Q6 / typical</text>
+<rect x="301.80" y="893" width="229.93" height="10" fill="#007e87"/>
+<text x="536.73" y="902" font-size="11" text-anchor="start">43</text>
+<rect x="301.80" y="909" width="43.68" height="10" fill="#bd541b"/>
+<text x="350.48" y="918" font-size="11" text-anchor="start">2.04</text>
+<rect x="301.80" y="925" width="235.25" height="10" fill="#6150a5"/>
+<text x="542.05" y="934" font-size="11" text-anchor="start">46.9</text>
+<text x="149.00" y="988" font-size="13" text-anchor="end">Q6 / hot</text>
+<rect x="301.80" y="962" width="163.65" height="10" fill="#007e87"/>
+<text x="470.45" y="971" font-size="11" text-anchor="start">14.5</text>
+<rect x="301.80" y="978" width="41.18" height="10" fill="#bd541b"/>
+<text x="347.98" y="987" font-size="11" text-anchor="start">1.96</text>
+<rect x="301.80" y="994" width="171.66" height="10" fill="#6150a5"/>
+<text x="478.46" y="1003" font-size="11" text-anchor="start">16.6</text>
+</g></svg>

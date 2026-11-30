@@ -1,0 +1,21 @@
+target/
+.env
+.run/
+.idea/
+*.iml
+.vscode/
+*.log
+hs_err_pid*
+/experiments/phase4/results/raw/
+/experiments/phase5/results/raw/
+/experiments/phase6/results/raw/
+/experiments/phase7/results/raw/
+/submission/
+pgdata/
+*.dump
+*.backup
+
+# Instructor handouts remain in the course workspace.
+/3170_ExampleSet.pdf
+/3170_TestSet(2).pdf
+/Project_CSC3170_2026_preview(1).pdf

@@ -1,0 +1,1 @@
+DROP INDEX idx_applications_confirmed_student, idx_applications_pending_course;

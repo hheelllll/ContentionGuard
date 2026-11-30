@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img">
+  <title>Actual batch-size distribution</title><desc>W1 • 32 workers • θ 1.2 • one point per phase-7 run before aggregation</desc>
+  <style>text{font-family:'Segoe UI',sans-serif;fill:#15253a} .tick{font-size:13px} .axis{font-size:13px;font-weight:600}</style>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="42" y="44" font-size="26" font-weight="700">Actual batch-size distribution</text>
+  <text x="42" y="69" font-size="14">W1 • 32 workers • θ 1.2 • one point per phase-7 run before aggregation</text>
+<text class="axis" x="85" y="106">Physical attempts (%)</text>
+<line x1="85" x2="842" y1="366.00" y2="366.00" stroke="#d7e1ea"/><text class="tick" x="76" y="370.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="316.00" y2="316.00" stroke="#d7e1ea"/><text class="tick" x="76" y="320.00" text-anchor="end">20</text>
+<line x1="85" x2="842" y1="266.00" y2="266.00" stroke="#d7e1ea"/><text class="tick" x="76" y="270.00" text-anchor="end">40</text>
+<line x1="85" x2="842" y1="216.00" y2="216.00" stroke="#d7e1ea"/><text class="tick" x="76" y="220.00" text-anchor="end">60</text>
+<line x1="85" x2="842" y1="166.00" y2="166.00" stroke="#d7e1ea"/><text class="tick" x="76" y="170.00" text-anchor="end">80</text>
+<line x1="85" x2="842" y1="116.00" y2="116.00" stroke="#d7e1ea"/><text class="tick" x="76" y="120.00" text-anchor="end">100</text>
+<text class="tick" x="115.00" y="388" text-anchor="middle">1</text>
+<text class="tick" x="214.57" y="388" text-anchor="middle">2</text>
+<text class="tick" x="314.14" y="388" text-anchor="middle">3</text>
+<text class="tick" x="413.71" y="388" text-anchor="middle">4</text>
+<text class="tick" x="513.29" y="388" text-anchor="middle">5</text>
+<text class="tick" x="612.86" y="388" text-anchor="middle">6</text>
+<text class="tick" x="712.43" y="388" text-anchor="middle">7</text>
+<text class="tick" x="812.00" y="388" text-anchor="middle">8</text>
+<text class="axis" x="463.5" y="410" text-anchor="middle">Logical writes in one batch</text>
+<path d="M108.50 140.05 H114.50 M111.50 140.05 V137.21 M108.50 137.21 H114.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="111.50" cy="138.96" r="4" fill="#a73968"/>
+<path d="M208.07 360.11 H214.07 M211.07 360.11 V357.90 M208.07 357.90 H214.07" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="211.07" cy="358.66" r="4" fill="#a73968"/>
+<path d="M307.64 365.29 H313.64 M310.64 365.29 V364.33 M307.64 364.33 H313.64" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="310.64" cy="364.34" r="4" fill="#a73968"/>
+<path d="M407.21 365.53 H413.21 M410.21 365.53 V364.82 M407.21 364.82 H413.21" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="410.21" cy="365.29" r="4" fill="#a73968"/>
+<path d="M506.79 365.76 H512.79 M509.79 365.76 V365.76 M506.79 365.76 H512.79" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="509.79" cy="365.76" r="4" fill="#a73968"/>
+<path d="M606.36 365.76 H612.36 M609.36 365.76 V365.76 M606.36 365.76 H612.36" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="609.36" cy="365.76" r="4" fill="#a73968"/>
+<path d="M705.93 365.76 H711.93 M708.93 365.76 V365.76 M705.93 365.76 H711.93" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="708.93" cy="365.76" r="4" fill="#a73968"/>
+<path d="M805.50 353.28 H811.50 M808.50 353.28 V353.14 M805.50 353.14 H811.50" fill="none" opacity=".5" stroke="#a73968"/>
+<circle cx="808.50" cy="353.22" r="4" fill="#a73968"/>
+<path d="M111.50 138.96 L211.07 358.66 L310.64 364.34 L410.21 365.29 L509.79 365.76 L609.36 365.76 L708.93 365.76 L808.50 353.22 " fill="none" stroke-width="2" stroke="#a73968"/>
+<circle cx="92" cy="436" r="5" fill="#a73968"/><text class="tick" x="104" y="441">P1-Fixed</text>
+<path d="M115.50 140.36 H121.50 M118.50 140.36 V137.05 M115.50 137.05 H121.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="118.50" cy="138.79" r="4" fill="#8a690d"/>
+<path d="M215.07 359.45 H221.07 M218.07 359.45 V356.07 M215.07 356.07 H221.07" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="218.07" cy="357.54" r="4" fill="#8a690d"/>
+<path d="M314.64 366.00 H320.64 M317.64 366.00 V365.30 M314.64 365.30 H320.64" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="317.64" cy="365.77" r="4" fill="#8a690d"/>
+<path d="M414.21 365.30 H420.21 M417.21 365.30 V364.58 M414.21 364.58 H420.21" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="417.21" cy="365.06" r="4" fill="#8a690d"/>
+<path d="M513.79 366.00 H519.79 M516.79 366.00 V365.77 M513.79 365.77 H519.79" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="516.79" cy="366.00" r="4" fill="#8a690d"/>
+<path d="M613.36 366.00 H619.36 M616.36 366.00 V365.77 M613.36 365.77 H619.36" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="616.36" cy="365.77" r="4" fill="#8a690d"/>
+<path d="M712.93 365.77 H718.93 M715.93 365.77 V365.53 M712.93 365.53 H718.93" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="715.93" cy="365.53" r="4" fill="#8a690d"/>
+<path d="M812.50 353.61 H818.50 M815.50 353.61 V353.46 M812.50 353.46 H818.50" fill="none" opacity=".5" stroke="#8a690d"/>
+<circle cx="815.50" cy="353.55" r="4" fill="#8a690d"/>
+<path d="M118.50 138.79 L218.07 357.54 L317.64 365.77 L417.21 365.06 L516.79 366.00 L616.36 365.77 L715.93 365.53 L815.50 353.55 " fill="none" stroke-width="2" stroke="#8a690d"/>
+<circle cx="254" cy="436" r="5" fill="#8a690d"/><text class="tick" x="266" y="441">P1-Adaptive</text>
+</svg>

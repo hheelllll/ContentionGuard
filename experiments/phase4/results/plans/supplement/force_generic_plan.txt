@@ -1,0 +1,18 @@
+force_generic_plan, status bound as Pending, course S103827
+Gather Merge  (estimated rows=24, actual rows=13, loops=1, shared hit=6638, shared read=0)
+  Sort  (estimated rows=12, actual rows=4, loops=3, shared hit=6638, shared read=0)
+    Sort Method: quicksort
+    Sort Key: ["a.application_id"]
+    Nested Loop  (estimated rows=12, actual rows=4, loops=3, shared hit=6622, shared read=0)
+      Join Type: Inner
+      Nested Loop  (estimated rows=12, actual rows=4, loops=3, shared hit=6583, shared read=0)
+        Join Type: Inner
+        Seq Scan on course_applications  (estimated rows=12, actual rows=4, loops=3, shared hit=6544, shared read=0)
+          Filter: (((course_id)::text = ($1)::text) AND ((status)::text = ($2)::text))
+          Rows Removed by Filter: 166662
+        Index Scan on users using users_pkey  (estimated rows=1, actual rows=1, loops=13, shared hit=39, shared read=0)
+          Index Cond: (user_id = a.student_id)
+      Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=1, loops=13, shared hit=39, shared read=0)
+        Index Cond: ((course_id)::text = ($1)::text)
+Planning Time: 0.176 ms
+Execution Time: 96.005 ms

@@ -1,0 +1,18 @@
+Measured plan: plans/LARGE/IDX0/Q3-typical-5.json
+Sort  (estimated rows=19, actual rows=13, loops=1, shared hit=1077, shared read=0)
+  Sort Method: quicksort
+  Sort Key: ["a.application_id"]
+  Nested Loop  (estimated rows=19, actual rows=13, loops=1, shared hit=1077, shared read=0)
+    Join Type: Inner
+    Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=1, loops=1, shared hit=3, shared read=0)
+      Index Cond: ((course_id)::text = 'S103827'::text)
+    Nested Loop  (estimated rows=19, actual rows=13, loops=1, shared hit=1074, shared read=0)
+      Join Type: Inner
+      Index Scan on course_applications using uq_active_student_course  (estimated rows=19, actual rows=13, loops=1, shared hit=1035, shared read=0)
+        Index Cond: ((course_id)::text = 'S103827'::text)
+        Filter: ((status)::text = 'Pending'::text)
+        Rows Removed by Filter: 13
+      Index Scan on users using users_pkey  (estimated rows=1, actual rows=1, loops=13, shared hit=39, shared read=0)
+        Index Cond: (user_id = a.student_id)
+Planning Time: 0.431 ms
+Execution Time: 4.951 ms

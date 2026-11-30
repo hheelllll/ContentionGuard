@@ -1,0 +1,14 @@
+# Instructor materials are distributed on Blackboard. The post-build receipt accompanies the ZIP.
+/3170_ExampleSet.pdf export-ignore
+/3170_TestSet(2).pdf export-ignore
+/Project_CSC3170_2026_preview(1).pdf export-ignore
+/docs/REPRODUCIBILITY.md export-ignore
+.env export-ignore
+.run export-ignore
+.idea export-ignore
+.vscode export-ignore
+**/target export-ignore
+**/raw export-ignore
+*.dump export-ignore
+*.backup export-ignore
+/submission export-ignore

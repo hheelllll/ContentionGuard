@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="730" viewBox="0 0 880 730" role="img">
+  <title>Business rejection and technical failure</title><desc>32 workers • θ = 1.2 • Separate scales per panel</desc>
+  <style>text{font-family:'Segoe UI',sans-serif;fill:#15253a} .tick{font-size:13px} .axis{font-size:13px;font-weight:600}</style>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <text x="42" y="44" font-size="26" font-weight="700">Business rejection and technical failure</text>
+  <text x="42" y="69" font-size="14">32 workers • θ = 1.2 • Separate scales per panel</text>
+<text class="axis" x="85" y="106">Business rejections / run</text>
+<line x1="85" x2="842" y1="334.00" y2="334.00" stroke="#d7e1ea"/><text class="tick" x="76" y="338.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="290.40" y2="290.40" stroke="#d7e1ea"/><text class="tick" x="76" y="294.40" text-anchor="end">300</text>
+<line x1="85" x2="842" y1="246.80" y2="246.80" stroke="#d7e1ea"/><text class="tick" x="76" y="250.80" text-anchor="end">600</text>
+<line x1="85" x2="842" y1="203.20" y2="203.20" stroke="#d7e1ea"/><text class="tick" x="76" y="207.20" text-anchor="end">900</text>
+<line x1="85" x2="842" y1="159.60" y2="159.60" stroke="#d7e1ea"/><text class="tick" x="76" y="163.60" text-anchor="end">1200</text>
+<line x1="85" x2="842" y1="116.00" y2="116.00" stroke="#d7e1ea"/><text class="tick" x="76" y="120.00" text-anchor="end">1500</text>
+<text class="tick" x="115.00" y="356" text-anchor="middle">W1</text>
+<text class="tick" x="347.33" y="356" text-anchor="middle">W2</text>
+<text class="tick" x="579.67" y="356" text-anchor="middle">W3</text>
+<text class="tick" x="812.00" y="356" text-anchor="middle">W4</text>
+<text class="axis" x="463.5" y="378" text-anchor="middle"></text>
+<path d="M101.50 334.00 H107.50 M104.50 334.00 V334.00 M101.50 334.00 H107.50" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="104.50" cy="334.00" r="4" fill="#29679a"/>
+<path d="M333.83 185.03 H339.83 M336.83 185.03 V185.03 M333.83 185.03 H339.83" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="336.83" cy="185.03" r="4" fill="#29679a"/>
+<path d="M566.17 333.42 H572.17 M569.17 333.42 V333.42 M566.17 333.42 H572.17" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="569.17" cy="333.42" r="4" fill="#29679a"/>
+<path d="M798.50 334.00 H804.50 M801.50 334.00 V334.00 M798.50 334.00 H804.50" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="801.50" cy="334.00" r="4" fill="#29679a"/>
+<path d="M104.50 334.00 L336.83 185.03 L569.17 333.42 L801.50 334.00 " fill="none" stroke-width="2" stroke="#29679a"/>
+<circle cx="92" cy="404" r="5" fill="#29679a"/><text class="tick" x="104" y="409">B1</text>
+<path d="M108.50 334.00 H114.50 M111.50 334.00 V334.00 M108.50 334.00 H114.50" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="111.50" cy="334.00" r="4" fill="#b55528"/>
+<path d="M340.83 184.89 H346.83 M343.83 184.89 V184.74 M340.83 184.74 H346.83" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="343.83" cy="184.89" r="4" fill="#b55528"/>
+<path d="M573.17 333.56 H579.17 M576.17 333.56 V333.42 M573.17 333.42 H579.17" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="576.17" cy="333.56" r="4" fill="#b55528"/>
+<path d="M805.50 334.00 H811.50 M808.50 334.00 V334.00 M805.50 334.00 H811.50" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="808.50" cy="334.00" r="4" fill="#b55528"/>
+<path d="M111.50 334.00 L343.83 184.89 L576.17 333.56 L808.50 334.00 " fill="none" stroke-width="2" stroke="#b55528"/>
+<circle cx="197" cy="404" r="5" fill="#b55528"/><text class="tick" x="209" y="409">B2</text>
+<path d="M115.50 334.00 H121.50 M118.50 334.00 V334.00 M115.50 334.00 H121.50" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="118.50" cy="334.00" r="4" fill="#7456a6"/>
+<path d="M347.83 189.10 H353.83 M350.83 189.10 V188.96 M347.83 188.96 H353.83" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="350.83" cy="188.96" r="4" fill="#7456a6"/>
+<path d="M580.17 333.85 H586.17 M583.17 333.85 V333.56 M580.17 333.56 H586.17" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="583.17" cy="333.85" r="4" fill="#7456a6"/>
+<path d="M812.50 334.00 H818.50 M815.50 334.00 V334.00 M812.50 334.00 H818.50" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="815.50" cy="334.00" r="4" fill="#7456a6"/>
+<path d="M118.50 334.00 L350.83 188.96 L583.17 333.85 L815.50 334.00 " fill="none" stroke-width="2" stroke="#7456a6"/>
+<circle cx="302" cy="404" r="5" fill="#7456a6"/><text class="tick" x="314" y="409">B3</text>
+<path d="M122.50 334.00 H128.50 M125.50 334.00 V334.00 M122.50 334.00 H128.50" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="125.50" cy="334.00" r="4" fill="#137e62"/>
+<path d="M354.83 185.03 H360.83 M357.83 185.03 V185.03 M354.83 185.03 H360.83" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="357.83" cy="185.03" r="4" fill="#137e62"/>
+<path d="M587.17 333.42 H593.17 M590.17 333.42 V333.42 M587.17 333.42 H593.17" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="590.17" cy="333.42" r="4" fill="#137e62"/>
+<path d="M819.50 334.00 H825.50 M822.50 334.00 V334.00 M819.50 334.00 H825.50" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="822.50" cy="334.00" r="4" fill="#137e62"/>
+<path d="M125.50 334.00 L357.83 185.03 L590.17 333.42 L822.50 334.00 " fill="none" stroke-width="2" stroke="#137e62"/>
+<circle cx="407" cy="404" r="5" fill="#137e62"/><text class="tick" x="419" y="409">B4</text>
+<text class="axis" x="85" y="418">Technical failures / run</text>
+<line x1="85" x2="842" y1="646.00" y2="646.00" stroke="#d7e1ea"/><text class="tick" x="76" y="650.00" text-anchor="end">0</text>
+<line x1="85" x2="842" y1="602.40" y2="602.40" stroke="#d7e1ea"/><text class="tick" x="76" y="606.40" text-anchor="end">200</text>
+<line x1="85" x2="842" y1="558.80" y2="558.80" stroke="#d7e1ea"/><text class="tick" x="76" y="562.80" text-anchor="end">400</text>
+<line x1="85" x2="842" y1="515.20" y2="515.20" stroke="#d7e1ea"/><text class="tick" x="76" y="519.20" text-anchor="end">600</text>
+<line x1="85" x2="842" y1="471.60" y2="471.60" stroke="#d7e1ea"/><text class="tick" x="76" y="475.60" text-anchor="end">800</text>
+<line x1="85" x2="842" y1="428.00" y2="428.00" stroke="#d7e1ea"/><text class="tick" x="76" y="432.00" text-anchor="end">1000</text>
+<text class="tick" x="115.00" y="668" text-anchor="middle">W1</text>
+<text class="tick" x="347.33" y="668" text-anchor="middle">W2</text>
+<text class="tick" x="579.67" y="668" text-anchor="middle">W3</text>
+<text class="tick" x="812.00" y="668" text-anchor="middle">W4</text>
+<text class="axis" x="463.5" y="690" text-anchor="middle">Workload</text>
+<path d="M101.50 646.00 H107.50 M104.50 646.00 V646.00 M101.50 646.00 H107.50" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="104.50" cy="646.00" r="4" fill="#29679a"/>
+<path d="M333.83 646.00 H339.83 M336.83 646.00 V646.00 M333.83 646.00 H339.83" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="336.83" cy="646.00" r="4" fill="#29679a"/>
+<path d="M566.17 646.00 H572.17 M569.17 646.00 V646.00 M566.17 646.00 H572.17" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="569.17" cy="646.00" r="4" fill="#29679a"/>
+<path d="M798.50 646.00 H804.50 M801.50 646.00 V646.00 M798.50 646.00 H804.50" fill="none" opacity=".5" stroke="#29679a"/>
+<circle cx="801.50" cy="646.00" r="4" fill="#29679a"/>
+<path d="M104.50 646.00 L336.83 646.00 L569.17 646.00 L801.50 646.00 " fill="none" stroke-width="2" stroke="#29679a"/>
+<circle cx="92" cy="716" r="5" fill="#29679a"/><text class="tick" x="104" y="721">B1</text>
+<path d="M108.50 585.40 H114.50 M111.50 585.40 V580.60 M108.50 580.60 H114.50" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="111.50" cy="582.78" r="4" fill="#b55528"/>
+<path d="M340.83 646.00 H346.83 M343.83 646.00 V646.00 M340.83 646.00 H346.83" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="343.83" cy="646.00" r="4" fill="#b55528"/>
+<path d="M573.17 592.37 H579.17 M576.17 592.37 V591.28 M573.17 591.28 H579.17" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="576.17" cy="592.15" r="4" fill="#b55528"/>
+<path d="M805.50 634.45 H811.50 M808.50 634.45 V631.83 M805.50 631.83 H811.50" fill="none" opacity=".5" stroke="#b55528"/>
+<circle cx="808.50" cy="632.27" r="4" fill="#b55528"/>
+<path d="M111.50 582.78 L343.83 646.00 L576.17 592.15 L808.50 632.27 " fill="none" stroke-width="2" stroke="#b55528"/>
+<circle cx="197" cy="716" r="5" fill="#b55528"/><text class="tick" x="209" y="721">B2</text>
+<path d="M115.50 524.57 H121.50 M118.50 524.57 V523.70 M115.50 523.70 H121.50" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="118.50" cy="523.92" r="4" fill="#7456a6"/>
+<path d="M347.83 634.01 H353.83 M350.83 634.01 V632.92 M347.83 632.92 H353.83" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="350.83" cy="633.57" r="4" fill="#7456a6"/>
+<path d="M580.17 590.19 H586.17 M583.17 590.19 V584.31 M580.17 584.31 H586.17" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="583.17" cy="584.52" r="4" fill="#7456a6"/>
+<path d="M812.50 613.52 H818.50 M815.50 613.52 V611.56 M812.50 611.56 H818.50" fill="none" opacity=".5" stroke="#7456a6"/>
+<circle cx="815.50" cy="612.43" r="4" fill="#7456a6"/>
+<path d="M118.50 523.92 L350.83 633.57 L583.17 584.52 L815.50 612.43 " fill="none" stroke-width="2" stroke="#7456a6"/>
+<circle cx="302" cy="716" r="5" fill="#7456a6"/><text class="tick" x="314" y="721">B3</text>
+<path d="M122.50 646.00 H128.50 M125.50 646.00 V646.00 M122.50 646.00 H128.50" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="125.50" cy="646.00" r="4" fill="#137e62"/>
+<path d="M354.83 646.00 H360.83 M357.83 646.00 V646.00 M354.83 646.00 H360.83" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="357.83" cy="646.00" r="4" fill="#137e62"/>
+<path d="M587.17 646.00 H593.17 M590.17 646.00 V646.00 M587.17 646.00 H593.17" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="590.17" cy="646.00" r="4" fill="#137e62"/>
+<path d="M819.50 646.00 H825.50 M822.50 646.00 V646.00 M819.50 646.00 H825.50" fill="none" opacity=".5" stroke="#137e62"/>
+<circle cx="822.50" cy="646.00" r="4" fill="#137e62"/>
+<path d="M125.50 646.00 L357.83 646.00 L590.17 646.00 L822.50 646.00 " fill="none" stroke-width="2" stroke="#137e62"/>
+<circle cx="407" cy="716" r="5" fill="#137e62"/><text class="tick" x="419" y="721">B4</text>
+</svg>

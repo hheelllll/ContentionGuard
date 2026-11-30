@@ -1,0 +1,16 @@
+Measured plan: plans/LARGE/IDX2/Q6-hot-2.json
+Sort  (estimated rows=21, actual rows=83, loops=1, shared hit=722, shared read=0)
+  Sort Method: quicksort
+  Sort Key: ["a.application_id"]
+  Nested Loop  (estimated rows=21, actual rows=83, loops=1, shared hit=722, shared read=0)
+    Join Type: Inner
+    Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=1, loops=1, shared hit=3, shared read=0)
+      Index Cond: ((course_id)::text = 'S103559'::text)
+    Nested Loop  (estimated rows=21, actual rows=83, loops=1, shared hit=719, shared read=0)
+      Join Type: Inner
+      Index Scan on course_applications using idx_applications_confirmed_student  (estimated rows=21, actual rows=83, loops=1, shared hit=470, shared read=0)
+        Index Cond: ((course_id)::text = 'S103559'::text)
+      Index Scan on users using users_pkey  (estimated rows=1, actual rows=1, loops=83, shared hit=249, shared read=0)
+        Index Cond: (user_id = a.student_id)
+Planning Time: 0.293 ms
+Execution Time: 2.731 ms

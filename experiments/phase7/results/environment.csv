@@ -1,0 +1,57 @@
+name,value
+mode,Phase7
+batch_limit,8
+adaptive_profile,CAUTIOUS
+aggregation_wait_ns,0
+adaptive_alpha,0.5
+adaptive_idle_half_life_ns,50000000
+BALANCED_medium_entry,2.25
+BALANCED_hot_entry,4.5
+BALANCED_exit_fraction,0.65
+CAUTIOUS_medium_entry,3.75
+CAUTIOUS_hot_entry,8.0
+CAUTIOUS_exit_fraction,0.72
+source_commit,a9cb39431c7fe3d61d66a71bf235eb874535dbea
+source_tree_sha256,f3091b5ce59abd189c678629e60472872f66f3d3a97ba5de5d40800f673e2509
+OS,Windows 11 10.0 amd64
+CPU,AMD Ryzen 9 9955HX 16-Core Processor
+logical_cores,32
+RAM_bytes,16299315200
+JVM,JetBrains s.r.o. 21.0.9+1-b1163.86
+JVM_args,[-Xmx1g]
+heap_max_bytes,1073741824
+driver,42.7.8
+prepareThreshold,0
+maximum_pool_size,32
+minimum_idle,0
+pool_timeout_ms,10000
+queue_capacity_total,128
+max_attempts,5
+retry_base_ns,250000
+retry_max_ns,4000000
+jitter,uniform half-to-full of bounded exponential delay
+warmup_requests_max,160
+warmup_selection,"first min(plan size, 160) requests, same worker assignment"
+request_boundary,"closed-loop direct business layer, no HTTP"
+index_configuration,IDX1
+matrix_order,repeat blocks shuffled by java.util.Random(seed + repeat)
+server_version,16.16
+server_version_num,160016
+max_connections,100
+shared_buffers,128MB
+work_mem,4MB
+maintenance_work_mem,64MB
+effective_cache_size,4GB
+synchronous_commit,on
+fsync,on
+full_page_writes,on
+wal_level,replica
+max_wal_size,1GB
+checkpoint_timeout,5min
+default_transaction_isolation,read committed
+deadlock_timeout,1s
+max_pred_locks_per_transaction,64
+track_counts,on
+track_io_timing,off
+autovacuum,on
+TimeZone,UTC

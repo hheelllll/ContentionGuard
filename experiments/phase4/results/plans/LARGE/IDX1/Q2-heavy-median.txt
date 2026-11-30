@@ -1,0 +1,18 @@
+Measured plan: plans/LARGE/IDX1/Q2-heavy-3.json
+Sort  (estimated rows=18, actual rows=150, loops=1, shared hit=603, shared read=0)
+  Sort Method: quicksort
+  Sort Key: ["a.application_id"]
+  Nested Loop  (estimated rows=18, actual rows=150, loops=1, shared hit=603, shared read=0)
+    Join Type: Inner
+    Nested Loop  (estimated rows=18, actual rows=150, loops=1, shared hit=153, shared read=0)
+      Join Type: Inner
+      Index Scan on users using users_pkey  (estimated rows=1, actual rows=1, loops=1, shared hit=3, shared read=0)
+        Index Cond: (user_id = '1416'::bigint)
+      Bitmap Heap Scan on course_applications  (estimated rows=18, actual rows=150, loops=1, shared hit=150, shared read=0)
+        Recheck Cond: (student_id = '1416'::bigint)
+        Bitmap Index Scan using idx_applications_student_status  (estimated rows=18, actual rows=150, loops=1, shared hit=3, shared read=0)
+          Index Cond: (student_id = '1416'::bigint)
+    Index Scan on courses using courses_pkey  (estimated rows=1, actual rows=1, loops=150, shared hit=450, shared read=0)
+      Index Cond: ((course_id)::text = (a.course_id)::text)
+Planning Time: 0.3 ms
+Execution Time: 0.694 ms
